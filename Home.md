@@ -6,6 +6,9 @@ Generally, the application tries to help people playing songs on guitar.
 To use the Guitar database unzip the songbook DB content (release/SongBook-db-....zip) and put it anywhere on your mobile device.
 Next, choose by the SongBook application explorer the selected *.crd song file, and then enjoy the lyrics with the chords.
 
+Example application screenshots:
 [[https://github.com/igrek51/android-songbook/blob/master/wiki/songbook-01-explorer.png|alt=file_explorer_view]]
+
 [[https://github.com/igrek51/android-songbook/blob/master/wiki/songbook-02-crdfile.png|alt=crd_file_view]]
+
 [[https://github.com/igrek51/android-songbook/blob/master/wiki/songbook-03-quickmenu.png|alt=quickmenu_view]]
